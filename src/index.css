@@ -1,0 +1,552 @@
+body {
+  background: #f4f6f8;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.dashboard-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+table {
+  width: 90%;
+  background: white;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background: #eaeaea;
+}
+
+input {
+  width: 100%;
+  padding: 5px;
+}
+
+button {
+  margin: 2px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+button.delete {
+  background: red;
+  color: white;
+  border: none;
+}
+
+.filter-bar {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.filter-bar input,
+.filter-bar select {
+  padding: 6px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.filter-wrapper {
+  position: relative;
+}
+
+.filter-btn {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filter-dropdown {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  background: white;
+  padding: 16px;
+  width: 260px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  z-index: 100;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.filter-field input,
+.filter-field select {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.filter-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.filter-actions button {
+  background: #e4e6eb;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+body {
+  background: white;
+  color: black;
+}
+
+table {
+  background: white;
+  color: black;
+}
+
+td, th {
+  color: black;
+}
+
+input {
+  color: black;
+  background: white;
+}
+
+.dashboard-page {
+  min-height: 100vh;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.dashboard-card {
+  width: 100%;
+  max-width: 1200px;
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.dashboard-title {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.filter-panel {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  background: #f7f8fa;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+}
+
+.filter-group input,
+.filter-group select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.clear-btn {
+  padding: 7px 14px;
+  background: #e4e6eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th {
+  background: #f5f6f7;
+  padding: 10px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 1px solid #ddd;
+}
+
+.data-table td {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.data-table input {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.actions button:first-child {
+  background: #1877f2;
+  color: white;
+}
+
+.actions .delete {
+  background: #e53935;
+  color: white;
+}
+/* =========================
+   FORCE DASHBOARD CENTERING
+   ========================= */
+
+.dashboard-page {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.dashboard-card {
+  margin: 0 auto;
+}
+
+/* If dashboard-wrapper is used anywhere */
+.dashboard-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Center table inside dashboard */
+.table-wrapper,
+table {
+  margin-left: auto;
+  margin-right: auto;
+}
+/* =====================================
+   PROFESSIONAL SOLID DASHBOARD OVERRIDES
+   ===================================== */
+
+/* Page background stays neutral */
+.dashboard-page {
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Solid centered container */
+.dashboard-card {
+  width: 100%;
+  max-width: 1100px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 6px; /* subtle, not flashy */
+  box-shadow: none;   /* solid professional look */
+  border: 1px solid #ddd;
+}
+
+/* Header clean & simple */
+.dashboard-header {
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+/* Remove any underline / decoration */
+.dashboard-title,
+h2 {
+  text-decoration: none;
+  border: none;
+  margin: 0;
+}
+
+/* Table centered and clean */
+.table-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.data-table,
+table {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+/* Table header – solid, no fancy effects */
+th {
+  background: #f2f2f2;
+  font-weight: 600;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Table cells */
+td {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+/* Inputs inside table */
+table input {
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  padding: 6px;
+  box-shadow: none;
+}
+
+/* Buttons – professional, flat */
+button {
+  box-shadow: none;
+  text-decoration: none;
+}
+
+.actions button {
+  background: #2f5597;
+  color: white;
+}
+
+.actions .delete {
+  background: #a61d24;
+}
+
+/* Remove hover fancy effects if any */
+button:hover {
+  opacity: 0.9;
+}
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1c1e21;
+}
+
+/* ===== PAGE LAYOUT ===== */
+.dashboard-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* ===== CARD ===== */
+.dashboard-card {
+  width: 100%;
+  max-width: 1200px;
+  background: #ffffff;
+  padding: 24px 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== TITLE ===== */
+.dashboard-card h2 {
+  margin: 0 0 20px 0;
+  font-size: 22px;
+  font-weight: 600;
+  text-align: center;
+  color: #050505;
+}
+
+/* ===== TABLE WRAPPER ===== */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* ===== TABLE ===== */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* ===== HEADER ===== */
+.data-table thead th {
+  background: #f5f6f7;
+  padding: 12px 10px;
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 1px solid #dadde1;
+  white-space: nowrap;
+}
+
+/* ===== ROWS ===== */
+.data-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.data-table tbody tr:hover {
+  background: #f7f8fa;
+}
+
+/* ===== CELLS ===== */
+.data-table td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ebecef;
+}
+
+/* ===== NAME & ROLE ===== */
+.data-table td:first-child,
+.data-table td:nth-child(2) {
+  font-weight: 500;
+}
+
+/* ===== DROPDOWNS ===== */
+.data-table select {
+  width: 70px;
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccd0d5;
+  background: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* ===== PREDICTION ===== */
+.data-table td:last-child {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ===== COLOR HELPERS (OPTIONAL JS INLINE STYLE USES THESE COLORS) ===== */
+.low {
+  color: #e53935;
+}
+
+.medium {
+  color: #1877f2;
+}
+
+.high {
+  color: #2e7d32;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .dashboard-card {
+    padding: 16px;
+  }
+
+  .dashboard-card h2 {
+    font-size: 18px;
+  }
+
+  .data-table {
+    font-size: 13px;
+  }
+  .dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.filter-wrapper {
+  position: relative;
+}
+
+.filter-btn {
+  background: #1877f2;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.filter-dropdown {
+  position: absolute;
+  right: 0;
+  top: 44px;
+  width: 260px;
+  background: white;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.15);
+  z-index: 100;
+}
+
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.filter-field select {
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.filter-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.filter-actions button {
+  background: #e4e6eb;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.pdf-btn {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+}
